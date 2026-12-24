@@ -1,0 +1,192 @@
+{
+  "name": "John Fayek",
+  "initials": "JF",
+  "headline": "I lead sales to Egypt’s hotels, restaurants and bars.",
+  "intro": "Sales Director at Egyptian International Beverage (Egybev), with 25+ years in beverages, FMCG, hospitality and B2B. Based in Cairo.",
+  "photo": "assets/photo.jpg",
+  "photoDescription": "John Fayek, smiling, wearing glasses and a light jacket",
+  "cv": "",
+
+  "browserTab": {
+    "title": "John Fayek, Sales Director in Cairo",
+    "description": "Sales and commercial leader with 25+ years in beverages, FMCG, hospitality and B2B."
+  },
+
+  "contact": {
+    "title": "Let’s talk business",
+    "email": "johngerges13@gmail.com",
+    "phone": "+20 122 222 9894",
+    "linkedin": "https://www.linkedin.com/in/john-fayek-sales-director",
+    "location": "Cairo, Egypt"
+  },
+
+  "map": {
+    "dots": 1000,
+    "caption": "About 1,000 active accounts, one dot each. Dot positions are illustrative.",
+    "description": "Map of Egypt covered in about 1,000 dots, one for each active account, from Aswan and Luxor in the south to the North Coast.",
+    "places": [
+      { "name": "North Coast", "longitude": 28.2, "latitude": 31.08, "label": "above" },
+      { "name": "Cairo", "longitude": 31.24, "latitude": 30.04, "label": "left" },
+      { "name": "Luxor", "longitude": 32.64, "latitude": 25.69, "label": "left" },
+      { "name": "Aswan", "longitude": 32.9, "latitude": 24.09, "label": "left" }
+    ]
+  },
+
+  "about": {
+    "title": "About",
+    "statement": "I run the national sales organization at Egybev: hotels and restaurants, the tourist market, key accounts, retail and distributors.",
+    "text": "My career has been built on steady double-digit growth, long partnerships with leading hotel groups, and sales teams that perform. I started at Canon as a sales executive in 1997, went on to run a branch of about 70 people, and have been with Egybev since 2008.",
+    "skillsTitle": "What I bring",
+    "skills": [
+      { "label": "Leadership", "items": ["Sales leadership and coaching", "Budgeting and commercial planning"] },
+      { "label": "Accounts", "items": ["HORECA and on-trade", "Key account management", "Contract negotiation", "Government tenders"] },
+      { "label": "Channels", "items": ["Channel strategy", "Distribution management", "Pricing strategy", "Outlet segmentation and Must Stock Lists (MSL)"] },
+      { "label": "Brand", "items": ["Trade marketing and point-of-sale materials (POSM)", "Brand activation and events"] }
+    ]
+  },
+
+  "results": {
+    "title": "Results",
+    "items": [
+      { "figure": "5x", "text": "Approximate growth in Egybev’s sales from 2008 to 2020, by opening new local and tourist-market accounts." },
+      { "figure": "35%", "text": "Approximate sales growth since I took over as Sales Director in 2023." },
+      { "figure": "15–25%", "text": "Annual growth, delivered consistently across a 25-year career." }
+    ]
+  },
+
+  "accounts": {
+    "title": "Accounts I’ve worked with",
+    "groups": [
+      {
+        "label": "Hotel groups",
+        "names": ["Travco", "Albatros", "Sunrise", "Rixos", "Four Seasons", "Accor", "Savoy", "Hwaidak", "Red Sea Group", "Sun Rays"]
+      },
+      {
+        "label": "Restaurants and venues",
+        "names": ["Baky Hospitality", "The Smokery", "Pier 88", "Le Pacha 1901", "Buddha-Bar", "Hard Rock Cafe"]
+      }
+    ]
+  },
+
+  "experience": {
+    "title": "Experience",
+    "companies": [
+      {
+        "name": "Egyptian International Beverage (Egybev)",
+        "dates": "August 2008 to present",
+        "roles": [
+          {
+            "title": "Sales Director & Channel Excellence",
+            "dates": "Jun 2023 – present",
+            "summary": "Leads a national team of 15, including 3 Area Managers and 6 Key Account Managers.",
+            "points": [
+              "Grew sales by ~35% since 2023 while owning the annual sales budget and commercial plan.",
+              "Manage ~1,000 active HORECA accounts across Egypt’s local and tourist markets.",
+              "Secured partnerships with Travco, Albatros, Sunrise, Rixos, Four Seasons and Hwaidak.",
+              "Built key accounts with Baky Hospitality, The Smokery, Pier 88, Le Pacha 1901, Buddha-Bar and Hard Rock Cafe.",
+              "Coach and develop the sales management team."
+            ]
+          },
+          {
+            "title": "Trade Marketing – Sales Development Manager",
+            "dates": "Dec 2020 – Jun 2023",
+            "summary": "",
+            "points": [
+              "Launched consumer-facing POSM concepts and in-outlet display materials for hotels and restaurants.",
+              "Redesigned outlet segmentation and built a Must Stock List (MSL) for each segment.",
+              "Designed channel-based sales incentive programs and the commercial planning process.",
+              "Upgraded how the company plans and runs events and brand activations."
+            ]
+          },
+          {
+            "title": "Deputy Sales Director",
+            "dates": "Aug 2008 – Dec 2020",
+            "summary": "",
+            "points": [
+              "Grew company sales roughly 5x over 12 years by opening new local and tourist-market accounts.",
+              "Negotiated contracts with Red Sea Group, Sun Rays, Travco, Albatros, Savoy, Four Seasons, Accor and Rixos.",
+              "Set annual targets for key customers and negotiated commercial terms with customers and management.",
+              "Built the annual sales plan, tracked performance, and managed key accounts and collections."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Canon EMEA, Egypt",
+        "dates": "July 1997 to June 2008",
+        "roles": [
+          {
+            "title": "Branch Manager – Mohandessin Branch",
+            "dates": "Jun 2004 – Jun 2008",
+            "summary": "Ran the branch end to end with a team of ~70.",
+            "points": [
+              "Led sales, maintenance engineering, copy center, administration, warehouse and logistics.",
+              "Set the branch’s annual plan and tracked sales weekly, monthly and quarterly against budget.",
+              "Approved customer contracts, set pricing and prepared government tenders."
+            ]
+          },
+          {
+            "title": "Sales Manager",
+            "dates": "Mar 2002 – May 2004",
+            "summary": "",
+            "points": [
+              "Led government tenders with expanded pricing authority; built quarterly and annual forecasts.",
+              "Trained the sales team as in-house trainer on CSAM, SPIN and Complex Sales programs."
+            ]
+          },
+          {
+            "title": "Assistant Sales Manager",
+            "dates": "Feb 2000 – Mar 2002",
+            "summary": "",
+            "points": []
+          },
+          {
+            "title": "Sales Executive",
+            "dates": "Jul 1997 – Jan 2000",
+            "summary": "Early roles covered forecasting, key account portfolio, new B2B accounts and collections.",
+            "points": []
+          }
+        ]
+      }
+    ]
+  },
+
+  "recommendations": {
+    "title": "What colleagues say",
+    "link": "https://www.linkedin.com/in/john-fayek-sales-director/details/recommendations/",
+    "linkText": "Read the full recommendations on LinkedIn",
+    "items": [
+      {
+        "quote": "A highly professional and results-driven leader with a strong understanding of the business and the commercial landscape.",
+        "name": "Paula Gerges",
+        "role": "Head of Talent Management & OD, Egybev"
+      },
+      {
+        "quote": "His network and relationships across customers and key accounts are unmatched.",
+        "name": "Andrew Pham",
+        "role": "Former direct report, now in travel retail at Diageo MENA"
+      },
+      {
+        "quote": "His knowledge in the FMCG world from the local market to the touristic is incredible.",
+        "name": "George Naguib",
+        "role": "Former direct report"
+      },
+      {
+        "quote": "One of the best sales directors I have had the pleasure of working with.",
+        "name": "Waguih Youssef",
+        "role": "Production Planning Section Head, Egybev"
+      }
+    ]
+  },
+
+  "education": {
+    "title": "Education and training",
+    "items": [
+      { "label": "Degree", "lines": ["Bachelor of Commerce, Accounting", "Zagazig University, Faculty of Commerce, Benha", "1993–1997"] },
+      { "label": "Canon EMEA", "lines": ["Certified Strategic Account Manager (CSAM)", "Professional Selling Skills (SPIN)", "Complex Sales", "Sales Technique", "Salesmanship & Marketing"] },
+      { "label": "almentor", "lines": ["The Art of Negotiation in Business Management, 2025", "Employee Management Skills, 2025", "Advanced Selling Strategies, 2024", "Pricing Strategies, 2024", "Effective Presentation Methods, 2024"] },
+      { "label": "Aspire", "lines": ["Empower Journey Training, 2023"] },
+      { "label": "Languages", "lines": ["Arabic, native", "English, full professional proficiency"] }
+    ]
+  }
+}
